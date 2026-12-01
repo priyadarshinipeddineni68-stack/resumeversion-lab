@@ -7,6 +7,20 @@ Keep track of resume versions, the jobs each one was sent to, and how each resum
 
 No database, login, API keys, AI or external services are used.
 
+**Live:** _pending first deploy — see [Deploy](#deploy)._
+
+**Repository:** https://github.com/priyadarshinipeddineni68-stack/resumeversion-lab
+
+## Deploy
+
+The repo includes [`render.yaml`](render.yaml), a Render blueprint. In production the Express server serves the built React client from the same port, so one web service is all you need.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/priyadarshinipeddineni68-stack/resumeversion-lab)
+
+Click the button, sign in to Render once with GitHub or Google, and press **Apply**. Render reads `render.yaml`, provisions a free web service with a mounted 1 GB disk at `/data`, runs `npm install && npm run build`, and starts the app with `npm start` on the `$PORT` it provides. The first build takes a few minutes; afterwards the live URL will look like `https://resumeversion-lab.onrender.com`.
+
+The mounted disk means resumes and applications you create survive restarts. Set `DATA_DIR=/data` is handled by the blueprint. The free plan sleeps the service after 15 minutes of no traffic; the next request wakes it in ~30 seconds.
+
 ## Run
 
 ```bash
