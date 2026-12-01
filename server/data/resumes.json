@@ -1,0 +1,30 @@
+[
+  {
+    "id": "4b406d45-767f-4dfc-9189-115a2d7257fa",
+    "label": "Backend v2",
+    "targetRole": "Backend Engineer",
+    "notes": "Node + Postgres focus",
+    "skills": [
+      "js",
+      "node",
+      "PostgreSQL",
+      "Docker",
+      "Figma"
+    ],
+    "createdAt": "2026-11-30T04:35:19.165Z",
+    "updatedAt": "2026-11-30T04:35:19.165Z"
+  },
+  {
+    "id": "93f4d597-bb43-4d24-b4f1-567c2beb9055",
+    "label": "Frontend v1",
+    "targetRole": "Frontend Engineer",
+    "notes": "",
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "createdAt": "2026-11-30T04:35:19.323Z",
+    "updatedAt": "2026-11-30T04:35:19.323Z"
+  }
+]

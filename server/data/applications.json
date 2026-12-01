@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bda6c2ad-3de7-4aed-8b9c-a17f3b05c31e",
+    "company": "Acme",
+    "roleTitle": "Backend Engineer",
+    "jobDescription": "We need Node.js, TypeScript, PostgreSQL, Kubernetes and AWS. JavaScript a must.",
+    "resumeId": "4b406d45-767f-4dfc-9189-115a2d7257fa",
+    "submissionDate": "2026-11-28",
+    "status": "applied",
+    "createdAt": "2026-11-30T04:35:19.496Z",
+    "updatedAt": "2026-11-30T04:35:19.496Z"
+  },
+  {
+    "id": "8148707a-0bb4-4222-a0bd-159f57e3d107",
+    "company": "Globex",
+    "roleTitle": "Frontend Developer",
+    "jobDescription": "React Native and React with TypeScript, Jest, accessibility.",
+    "resumeId": "93f4d597-bb43-4d24-b4f1-567c2beb9055",
+    "submissionDate": "2026-11-20",
+    "status": "interview",
+    "createdAt": "2026-11-30T04:35:19.591Z",
+    "updatedAt": "2026-11-30T04:35:19.591Z"
+  }
+]

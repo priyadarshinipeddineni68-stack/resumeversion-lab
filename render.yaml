@@ -1,0 +1,20 @@
+# Render blueprint. Create a new "Blueprint" in the Render dashboard and point it
+# at this repository; Render reads this file and provisions the service.
+services:
+  - type: web
+    name: resumeversion-lab
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    # Render sets PORT automatically; DATA_DIR points at the mounted disk below so
+    # saved resumes and applications survive restarts and deploys.
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
