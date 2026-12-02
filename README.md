@@ -2,7 +2,7 @@
 
 Track resume versions, log the jobs each one was sent to, and see how the resume's documented skills compare with each job description — using plain keyword overlap, no AI.
 
-- **Live:** _pending first deploy — paste the Render URL here_
+- **Live:** https://resumeversion-lab.vercel.app
 - **Repo:** https://github.com/priyadarshinipeddineni68-stack/resumeversion-lab
 
 React + Vite client in `client/`, Node + Express API in `server/`. Data is kept as JSON files in `server/data/`. No database, login or external services.
@@ -23,7 +23,9 @@ The server respects `PORT` (host-assigned) and falls back to `API_PORT` for loca
 
 ## Deploy
 
-[`render.yaml`](render.yaml) is a Render blueprint. Click the button, sign in once, press **Apply**. Render provisions a free web service with a 1 GB disk mounted at `/data` so saved entries survive restarts (the free plan sleeps the service after 15 minutes of no traffic; the next request wakes it in ~30 seconds).
+Currently deployed on **Vercel** (see the Live link above). `api/index.js` wraps the Express app as a serverless function and seeds `/tmp` with the bundled demo data on each cold start, so the demo set is always visible. Vercel has no writable disk, so **anything added through the UI is ephemeral** — it lives only until the serverless instance is recycled.
+
+For persistence, the repo also ships a Render blueprint ([`render.yaml`](render.yaml)) that mounts a 1 GB disk at `/data`. One-click deploy:
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/priyadarshinipeddineni68-stack/resumeversion-lab)
 
